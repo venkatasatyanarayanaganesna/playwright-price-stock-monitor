@@ -4787,6 +4787,15 @@
       "targetPrice": 50,
       "timestamp": "2027-01-01T04:33:13.198Z",
       "error": null
+    },
+    {
+      "name": "A Light in the Attic",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "price": 51.77,
+      "inStock": true,
+      "targetPrice": 50,
+      "timestamp": "2027-01-01T14:08:00.364Z",
+      "error": null
     }
   ],
   "https://books.toscrape.com/catalogue/soumission_998/index.html": [
@@ -9576,6 +9585,15 @@
       "inStock": true,
       "targetPrice": 45,
       "timestamp": "2027-01-01T04:33:13.307Z",
+      "error": null
+    },
+    {
+      "name": "Soumission",
+      "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+      "price": 50.1,
+      "inStock": true,
+      "targetPrice": 45,
+      "timestamp": "2027-01-01T14:08:00.509Z",
       "error": null
     }
   ]
